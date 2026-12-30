@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config\.php|README_KH\.txt)$">
+  Require all denied
+</FilesMatch>
